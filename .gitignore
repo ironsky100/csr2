@@ -1,0 +1,23 @@
+# 환경 변수 파일을 Git에서 무시
+
+# env / secrets
+.env
+
+# build
+/target/
+
+# logs
+@Logs/
+*.log
+
+# IDE
+.classpath
+.project
+.settings/
+
+# temp / artifacts
+*.mmf
+jar-in-jar-loader.zip
+
+hs_err_*.log
+.DS_Store
